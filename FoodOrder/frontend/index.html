@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Order System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🍽️ Food Order System</h1>
+
+<div class="menu-container">
+    <div class="category">
+        <h2>🍔 Snacks</h2>
+        <div class="menu-grid">
+            <div class="item"><h3>Burger</h3><p>₹120</p><button onclick="addItem('Burger',120)">Add</button></div>
+            <div class="item"><h3>Pizza</h3><p>₹250</p><button onclick="addItem('Pizza',250)">Add</button></div>
+            <div class="item"><h3>Sandwich</h3><p>₹80</p><button onclick="addItem('Sandwich',80)">Add</button></div>
+            <div class="item"><h3>Pasta</h3><p>₹150</p><button onclick="addItem('Pasta',150)">Add</button></div>
+        </div>
+    </div>
+
+    <!-- BEVERAGES -->
+    <div class="category">
+        <h2>🥤 Beverages</h2>
+        <div class="menu-grid">
+            <div class="item"><h3>Coke</h3><p>₹90</p><button onclick="addItem('Coke',90)">Add</button></div>
+            <div class="item"><h3>Orange Juice</h3><p>₹50</p><button onclick="addItem('Orange Juice',50)">Add</button></div>
+            <div class="item"><h3>Cold Coffee</h3><p>₹100</p><button onclick="addItem('Cold Coffee',100)">Add</button></div>
+            <div class="item"><h3>Lime Soda</h3><p>₹40</p><button onclick="addItem('Lime Soda',40)">Add</button></div>
+        </div>
+    </div>
+
+    <!-- RICE -->
+    <div class="category">
+        <h2>🍚 Rice Dishes</h2>
+        <div class="menu-grid">
+            <div class="item"><h3>Veg Biryani</h3><p>₹180</p><button onclick="addItem('Veg Biryani',180)">Add</button></div>
+            <div class="item"><h3>Chicken Biryani</h3><p>₹250</p><button onclick="addItem('Chicken Biryani',250)">Add</button></div>
+            <div class="item"><h3>Mutton Biryani</h3><p>₹300</p><button onclick="addItem('Mutton Biryani',300)">Add</button></div>
+        </div>
+    </div>
+    <div class="category">
+    <h2>🍛 Fried Rice</h2>
+    <div class="menu-grid">
+        <div class="item">
+            <h3>Chicken Fried Rice</h3>
+            <p>₹180</p>
+            <button onclick="addItem('Chicken Fried Rice',180)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Egg Fried Rice</h3>
+            <p>₹150</p>
+            <button onclick="addItem('Egg Fried Rice',150)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Mushroom Fried Rice</h3>
+            <p>₹190</p>
+            <button onclick="addItem('Mushroom Fried Rice',190)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Paneer Fried Rice</h3>
+            <p>₹160</p>
+            <button onclick="addItem('Paneer Fried Rice',160)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Veg Fried Rice</h3>
+            <p>₹120</p>
+            <button onclick="addItem('Veg Fried Rice',120)">Add</button>
+        </div>
+    </div>
+</div>
+<div class="category">
+    <h2>🥛 Milkshakes</h2>
+    <div class="menu-grid">
+        <div class="item">
+            <h3>Chocolate Milkshake</h3>
+            <p>₹130</p>
+            <button onclick="addItem('Chocolate Milkshake',130)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Vanilla Milkshake</h3>
+            <p>₹120</p>
+            <button onclick="addItem('Vanilla Milkshake',120)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Strawberry Milkshake</h3>
+            <p>₹140</p>
+            <button onclick="addItem('Strawberry Milkshake',140)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Mango Milkshake</h3>
+            <p>₹150</p>
+            <button onclick="addItem('Mango Milkshake',150)">Add</button>
+        </div>
+    </div>
+</div>
+<div class="category">
+    <h2>🍜 Noodles</h2>
+    <div class="menu-grid">
+
+        <div class="item">
+            <h3>Chicken Noodles</h3>
+            <p>₹170</p>
+            <button onclick="addItem('Chicken Noodles',170)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Egg Noodles</h3>
+            <p>₹140</p>
+            <button onclick="addItem('Egg Noodles',140)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Mushroom Noodles</h3>
+            <p>₹180</p>
+            <button onclick="addItem('Mushroom Noodles',180)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Paneer Noodles</h3>
+            <p>₹150</p>
+            <button onclick="addItem('Paneer Noodles',150)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Veg Noodles</h3>
+            <p>₹110</p>
+            <button onclick="addItem('Veg Noodles',110)">Add</button>
+        </div>
+
+    </div>
+</div>
+<div class="category">
+    <h2>🍛 Curries</h2>
+    <div class="menu-grid">
+
+        <div class="item">
+            <h3>Chicken Curry</h3>
+            <p>₹220</p>
+            <button onclick="addItem('Chicken Curry',220)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Paneer Butter Masala</h3>
+            <p>₹200</p>
+            <button onclick="addItem('Paneer Butter Masala',200)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Dal Makhani</h3>
+            <p>₹180</p>
+            <button onclick="addItem('Dal Makhani',180)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Chole Masala</h3>
+            <p>₹160</p>
+            <button onclick="addItem('Chole Masala',160)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Aloo Gobi</h3>
+            <p>₹150</p>
+            <button onclick="addItem('Aloo Gobi',150)">Add</button>
+        </div>
+
+    </div>
+</div>
+<div class="category">
+    <h2>🍞 Breads</h2>
+    <div class="menu-grid">
+
+        <div class="item">
+            <h3>Naan</h3>
+            <p>₹40</p>
+            <button onclick="addItem('Naan',40)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Roti</h3>
+            <p>₹30</p>
+            <button onclick="addItem('Roti',30)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Paratha</h3>
+            <p>₹50</p>
+            <button onclick="addItem('Paratha',50)">Add</button>
+        </div>
+
+        <div class="item">
+            <h3>Butter Naan</h3>
+            <p>₹60</p>
+            <button onclick="addItem('Butter Naan',60)">Add</button>
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+<!-- CART -->
+<h2>🛒 Cart</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Item</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Total</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="cart"></tbody>
+</table>
+
+<h3>Grand Total: ₹<span id="grandTotal">0</span></h3>
+
+<button class="order-btn" onclick="placeOrder()">Place Order</button>
+
+<hr>
+
+<!-- PAYMENT -->
+<div class="payment">
+    <h2>💳 Payment Method</h2>
+
+    <label><input type="radio" name="payment" value="Cash" onclick="togglePayment()"> Cash</label>
+    <label><input type="radio" name="payment" value="UPI" onclick="togglePayment()"> UPI</label>
+    <label><input type="radio" name="payment" value="NetBanking" onclick="togglePayment()"> Net Banking</label>
+    <label><input type="radio" name="payment" value="Card" onclick="togglePayment()"> Card</label>
+
+    <!-- UPI -->
+    <div id="upiBox" style="display:none;">
+        <input type="text" id="upiId" placeholder="example@upi" onkeyup="generateQR()">
+        <div id="qrBox" style="display:none;">
+            <img id="upiQR" width="180">
+            <p>Scan & Pay</p>
+        </div>
+    </div>
+
+    <!-- NET BANKING -->
+    <div id="bankBox" style="display:none;">
+        <select id="bankName">
+            <option value="">Select Bank</option>
+            <option>SBI</option>
+            <option>HDFC</option>
+            <option>ICICI</option>
+            <option>Axis</option>
+        </select>
+    </div>
+
+    <!-- CARD -->
+    <div id="cardBox" style="display:none;">
+        <input type="text" id="cardNumber" placeholder="Card Number" maxlength="16"><br>
+        <input type="month" id="expiry"><br>
+        <input type="password" id="cvv" placeholder="CVV" maxlength="3">
+    </div>
+</div>
+
+<hr>
+
+<!-- RECEIPT -->
+<div id="receipt" style="display:none; border:2px solid black; padding:15px;">
+    <h2>🧾 Order Receipt</h2>
+    <p><b>Date:</b> <span id="rDate"></span></p>
+    <p><b>Payment:</b> <span id="rPayment"></span></p>
+
+    <table border="1" width="100%">
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th>Qty</th>
+                <th>Price</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody id="rItems"></tbody>
+    </table>
+
+    <h3>Total: ₹<span id="rTotal"></span></h3>
+
+    <button onclick="window.print()">🖨 Print</button>
+</div>
+
+<button onclick="downloadReceipt()">📄 Download Receipt</button>
+
+<!-- SCRIPTS -->
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</body>
+</html>
